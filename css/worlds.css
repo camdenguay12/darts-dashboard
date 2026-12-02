@@ -4,3 +4,53 @@
 .wc-seed{color:#e5b44d;font-weight:800;font-variant-numeric:tabular-nums;margin-right:4px}.wc-available .wc-gold-0 .wc-seed{color:#493006}.wc-available .wc-gold-1 .wc-seed{color:#fff0b2}
 
 .wc-quarter-0{--quarter-bg:#253c32;--quarter-edge:#65bd90}.wc-quarter-1{--quarter-bg:#29374b;--quarter-edge:#81a9e5}.wc-quarter-2{--quarter-bg:#483a24;--quarter-edge:#e0b75d}.wc-quarter-3{--quarter-bg:#423047;--quarter-edge:#c79ad8}.wc-pair[class*="wc-quarter-"]{background:var(--quarter-bg);border-left:3px solid var(--quarter-edge)}.wc-quarter-label{display:block;color:var(--quarter-edge);font-size:12px;margin-bottom:5px}.wc-quarter-legend{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.wc-quarter-legend span{background:var(--quarter-bg);border-left:3px solid var(--quarter-edge);padding:6px 9px;border-radius:4px;font-size:12px;color:#f5f2e9}.wc-cross-quarter{border-left:3px solid #8a958c}
+
+/* Compact, clickable match list. Prices appear exclusively in the dialog. */
+.world-panel .wc-match{width:100%;display:grid;grid-template-columns:28px minmax(0,1fr) 44px minmax(0,1fr) 16px;gap:8px;align-items:center;border:0;border-bottom:1px solid #34433c;border-radius:4px;background:transparent;padding:8px 6px;text-align:left;font-size:14px;min-height:43px;line-height:1.25}
+.world-panel .wc-match[hidden]{display:none}
+.world-panel .wc-match:hover{background:#23392d}
+.wc-match-num,.wc-match-vs{color:#aab9af;font-variant-numeric:tabular-nums}
+.wc-match-num{font-size:11px}
+.wc-match-vs{text-align:center;font-size:12px}
+.wc-match-player{min-width:0;overflow-wrap:anywhere}
+.wc-match-player:nth-child(4){text-align:right}
+.wc-match-chevron{font-size:23px;color:#e5b44d;line-height:1;text-align:right}
+body.wc-modal-open{overflow:hidden}
+.wc-match-dialog{width:min(820px,94vw);max-height:min(88vh,900px);max-height:min(88dvh,900px);margin:auto;padding:0;overflow:auto;border:1px solid #52695a;border-radius:15px;color:#f2f2e5;background:#17231e;box-shadow:0 24px 100px #0008;overscroll-behavior:contain}
+.wc-match-dialog::backdrop{background:rgba(0,0,0,.74)}
+.wc-modal-head{position:sticky;top:0;z-index:2;display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:18px 20px;background:#17231e;border-bottom:1px solid #52695a}
+.wc-modal-head h2{font-size:clamp(24px,4.8vw,38px);line-height:1.05;overflow-wrap:anywhere}
+.wc-modal-head .eyebrow{font-size:10px}
+.wc-modal-close{flex:0 0 40px;width:40px;height:40px;padding:0;border:1px solid #52695a;border-radius:8px;color:#f2f2e5;background:#24362d;font-size:28px;line-height:1;cursor:pointer}
+#wcDialogBody{padding:16px 20px 22px}
+#wcDialogBody h3{font-size:24px;line-height:1.15}
+#wcDialogBody .wc-note{color:#b7c4b8;line-height:1.5;margin:6px 0 12px}
+.wc-odds-section{margin-bottom:20px}
+.wc-odds-grid,.wc-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.wc-odds-grid>div,.wc-form-card{border:1px solid #40574a;background:#101b16;border-radius:9px;padding:12px;min-width:0}
+.wc-odds-grid>div{display:flex;flex-direction:column;gap:4px;overflow-wrap:anywhere}
+.wc-odds-grid strong{font:800 30px/1.1 'Barlow Condensed',sans-serif;color:#e5b44d}
+.wc-odds-grid small{font-size:10px;color:#a6afa7}
+.wc-form-title{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.wc-form-title h3{overflow-wrap:anywhere}
+.wc-form-title>span{text-align:right;font-size:10px;color:#b7c4b8;flex:0 0 auto}
+.wc-form-title b{display:block;color:#f2f2e5;font-size:21px}
+.wc-form-chart{width:100%;height:auto;display:block;margin-top:9px}
+.wc-form-chart text{font-family:Inter,sans-serif;font-size:10px;fill:#c4d0c6}
+.wc-note.wc-chart-caption{text-align:center;font-size:10px;margin:0 0 6px}
+.wc-form-history{padding:0 0 0 20px;margin:0 0 9px;font-size:12px;font-variant-numeric:tabular-nums;color:#c7d3c9}
+.wc-form-history li{padding:6px 0;border-bottom:1px solid #34433c}
+.wc-form-history li>div{display:inline-flex;flex-direction:column;vertical-align:middle;width:calc(100% - 48px);overflow-wrap:anywhere;padding-right:5px}
+.wc-form-history small{font-size:10px;color:#acb9af;line-height:1.25;margin-top:3px}
+.wc-form-history li>b{float:right;color:#f2f2e5;font-size:12px}
+.wc-form-source{font-size:11px;color:#9dd8b6;text-decoration:underline}
+@media(max-width:520px){
+ .world-panel .wc-match{grid-template-columns:20px minmax(0,1fr) 24px minmax(0,1fr) 10px;gap:4px;padding:8px 3px;font-size:12px}
+ .wc-match-chevron{font-size:18px}
+ .world-panel .wc-match-player .wc-seed{margin-right:2px}
+ .wc-match-dialog{width:94vw;max-height:92vh;max-height:92dvh}
+ .wc-modal-head{padding:12px;gap:8px}
+ #wcDialogBody{padding:12px}
+ .wc-form-grid{grid-template-columns:1fr}
+ .wc-odds-grid>div,.wc-form-card{padding:9px}
+}
