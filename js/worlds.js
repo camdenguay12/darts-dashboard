@@ -92,7 +92,6 @@ async function valuePage(){
   const byGap=(a,b)=>gapValue(b)-gapValue(a)||a.name.localeCompare(b.name);
   const complete=ranked.filter(r=>Number.isFinite(r.edge)).sort(byGap),positive=complete.filter(r=>r.edge>0);
   const topTen=positive.slice(0,10);
-  const topRows=topTen.map((r,i)=>'<button type="button" class="wc-value-top-row" data-top-match="'+r.match+'" aria-label="'+esc("Rank "+(i+1)+", "+r.name+" versus "+r.opponent+", "+signed(r.edge*100,1)+" percentage point gap, open matchup")+'"><span class="wc-value-top-rank">'+(i+1)+'</span><span class="wc-value-top-name"><strong>'+esc(r.name)+(r.older?' †':'')+'</strong><small>vs '+esc(r.opponent)+'</small></span><span class="wc-value-top-market"><small class="wc-value-top-mobile">Market odds</small><strong class="wc-value-price">'+oddsLabel(r.name)+'</strong><small>'+percent(r.implied)+' implied</small></span><span class="wc-value-top-scoring"><small class="wc-value-top-mobile">Form odds</small><strong class="wc-value-model-odds">'+scoringOdds(r.proxy)+'</strong><small>'+percent(r.proxy)+' scoring</small></span><span class="wc-value-top-gap"><strong class="'+(r.edge>0?"wc-value-positive":r.edge<0?"wc-value-negative":"")+'">'+signed(r.edge*100,1)+' pp</strong></span></button>').join("");
 
   root.innerHTML='<p class="eyebrow">World Championship · Statistical preview</p><h2>Value Analysis</h2>'+
   '<details class="wc-value-method"><summary>How the value model works (scoring, not win odds)</summary>'+
@@ -102,17 +101,16 @@ async function valuePage(){
   '<p><b>Scoring chance:</b> an approximate predictive Student-t probability of a higher average in an independent future match uses the same mean difference, predictive variance sA²(1 + 1/nA) + sB²(1 + 1/nB), and Welch–Satterthwaite degrees of freedom. This allows for match-to-match variability rather than treating certainty about a mean as certainty about winning.</p>'+
   '<p><b>Moneyline:</b> for positive American odds +X, break-even = 100/(X+100); for negative odds −X, break-even = X/(X+100). No-vig probability divides each implied probability by the sum for the two players, as an approximate market reference. Proxy gap = scoring chance − raw break-even probability, in percentage points.</p>'+
   '<p><b>Limitations:</b> ten matches is a small sample; the model assumes roughly independent, stationary, approximately normal scoring performances. Different opponents, tournament levels, match formats, finishing accuracy, set play and stale histories can distort estimates. The odds are from Dec 1, 2026 (Oddschecker/OddsPortal); form was collected Dec 2, 2026 (Darts Orakel, plus Mastercaller for José Marques). No live prices, model calibration, or historical backtesting. <a href="https://www.itl.nist.gov/div898/handbook/eda/section3/eda353.htm" target="_blank" rel="noopener">Welch test reference ↗</a></p></details>'+
-  '<section class="wc-value-leaderboard" aria-label="Top ten proxy gaps"><div class="wc-value-leaderboard-title"><h3>Top 10 · Largest positive gaps</h3></div><div class="wc-value-top-head" aria-hidden="true"><span>#</span><span>Player / opponent</span><span>Market odds</span><span class="wc-value-top-scoring">Form odds</span><span>Gap</span></div><div id="valueTopTen">'+(topRows||'<p class="wc-note">No positive gaps available.</p>')+'</div></section>'+
-  '<h3 class="wc-value-full-heading">All player comparisons</h3><div class="wc-tools wc-value-tools"><input id="valueSearch" placeholder="Find player or opponent" aria-label="Find player or opponent"><label class="wc-value-sort"><span>Sort by</span><select id="valueSort"><option value="edge" selected>Gap: highest to lowest</option><option value="p">Smallest p-value</option><option value="diff">Largest average advantage</option><option value="proxy">Highest scoring chance</option></select></label><label class="wc-value-check"><input id="positiveOnly" type="checkbox"> Positive proxy gap only</label></div><p id="valueCount" class="wc-note" aria-live="polite"></p>'+
+  '<h3 class="wc-value-full-heading">Player comparisons</h3><div class="wc-tools wc-value-tools"><input id="valueSearch" placeholder="Find player or opponent" aria-label="Find player or opponent"><label class="wc-value-sort"><span>Sort by</span><select id="valueSort"><option value="edge" selected>Gap: highest to lowest</option><option value="p">Smallest p-value</option><option value="diff">Largest average advantage</option><option value="proxy">Highest scoring chance</option></select></label><label class="wc-value-sort"><span>Show</span><select id="valueView"><option value="all" selected>All players</option><option value="positive">Positive gaps only</option><option value="top10">Top 10 positive gaps</option></select></label></div><p id="valueCount" class="wc-note" aria-live="polite"></p>'+
   '<div class="wc-value-head" aria-hidden="true"><span>Player / opponent</span><span>Last 10 means</span><span>Mean Δ</span><span>Welch test</span><span>Market odds</span><span>Form odds</span><span>Proxy gap</span></div><div id="valueRows"></div><p class="wc-note">Tap a row for the original odds, comparison chart and match histories. † indicates the matchup includes older records; inspect the dates.</p>';
-  root.querySelectorAll("[data-top-match]").forEach(b=>b.onclick=()=>openMatch(Number(b.dataset.topMatch),b));
-  const search=root.querySelector("#valueSearch"),sort=root.querySelector("#valueSort"),check=root.querySelector("#positiveOnly"),rows=root.querySelector("#valueRows");
+  const search=root.querySelector("#valueSearch"),sort=root.querySelector("#valueSort"),view=root.querySelector("#valueView"),rows=root.querySelector("#valueRows");
   function show(){
     let q=search.value.trim().toLowerCase();
-    const selected=ranked.filter(r=>(!q||(r.name+" "+r.opponent).toLowerCase().includes(q))&&(!check.checked||r.edge>0));
+    const pool=view.value==="top10"?topTen:view.value==="positive"?positive:ranked;
+    const selected=pool.filter(r=>!q||(r.name+" "+r.opponent).toLowerCase().includes(q));
     const value=r=>sort.value==="p"?(r.p??Infinity):-(r[sort.value]??-Infinity);
     selected.sort(sort.value==="edge"?byGap:(a,b)=>value(a)-value(b)||byGap(a,b));
-    root.querySelector("#valueCount").textContent=selected.length+" of "+ranked.length+" players · "+(check.checked?"positive proxy gaps only":"all proxy gaps")+".";
+    root.querySelector("#valueCount").textContent=selected.length+" of "+pool.length+" players · "+(view.value==="top10"?"top 10 positive gaps":view.value==="positive"?"positive proxy gaps only":"all proxy gaps")+".";
     rows.innerHTML=selected.map(r=>{
       const gap=Number.isFinite(r.edge)?signed(r.edge*100,1)+" pp":"—",gapClass=r.edge>0?"wc-value-positive":r.edge<0?"wc-value-negative":"";
       return '<button type="button" class="wc-value-row" data-value-match="'+r.match+'" aria-label="'+esc(r.name+" versus "+r.opponent+", proxy gap "+gap+", open match details")+'">'+
@@ -126,8 +124,8 @@ async function valuePage(){
     }).join("")||'<p class="wc-note">No players match your filters.</p>';
     rows.querySelectorAll("[data-value-match]").forEach(b=>b.onclick=()=>openMatch(Number(b.dataset.valueMatch),b));
   }
-  sort.value="edge";check.checked=false;
-  search.oninput=show;sort.onchange=show;check.onchange=show;show();
+  sort.value="edge";view.value="all";
+  search.oninput=show;sort.onchange=show;view.onchange=show;show();
  }catch(error){root.innerHTML='<h2>Value Analysis</h2><p>Unable to load the saved comparison snapshot. Please reload the page.</p>';console.error(error)}
 }
 async function refresh(){try{const response=await fetch("https://raw.githubusercontent.com/camdenguay12/darts-dashboard/main/data/world-championship-2027.json?t="+Date.now(),{cache:"no-store"});if(!response.ok)throw Error();const d=await response.json();if(d.draw.length!==64)throw Error();draw=d.draw;results=d.results||{};source=d.source;updated=d.updatedAt;reconcile();({today,predictor,fantasy}[mode])()}catch(e){if(!draw.length){try{const d=await (await fetch("data/world-championship-2027.json")).json();draw=d.draw;results=d.results||{};source=d.source;updated=d.updatedAt;reconcile();({today,predictor,fantasy}[mode])()}catch{root.textContent="Unable to load championship draw. Please refresh."}}}}
