@@ -123,3 +123,23 @@ body.wc-modal-open{overflow:hidden}
  .wc-value-top-row,.wc-value-top-gap{font-size:12px}
  .wc-value-top-row small{font-size:9px}
 }
+
+/* Compare the two American prices without hiding the form price on phones. */
+.wc-value-model-odds{color:#92cbe9;font-variant-numeric:tabular-nums}
+@media(max-width:520px){
+ .wc-value-top-head{display:none}
+ .world-panel .wc-value-top-row{grid-template-columns:19px minmax(0,1fr) minmax(0,1fr) minmax(0,.85fr);gap:5px 7px;padding:9px 3px}
+ .wc-value-top-row .wc-value-top-rank{grid-area:1/1;align-self:start}
+ .wc-value-top-row .wc-value-top-name{grid-area:1/2/2/4}
+ .wc-value-top-row .wc-value-top-gap{grid-area:1/4;align-self:start}
+ .wc-value-top-row .wc-value-top-market{grid-area:2/2}
+ .wc-value-top-row .wc-value-top-scoring{display:block;grid-area:2/3/3/5}
+ .wc-value-top-row .wc-value-top-mobile{display:block;margin:0 0 2px;text-transform:uppercase;letter-spacing:.03em;color:#b6c9b9}
+}
+
+@media(max-width:760px){
+ .wc-value-row>span:nth-child(4){grid-area:4/1}
+ .wc-value-row>span:nth-child(5){grid-area:3/1}
+ .wc-value-row>span:nth-child(6){grid-area:3/2}
+ .wc-value-row>span:nth-child(7){grid-area:4/2}
+}
