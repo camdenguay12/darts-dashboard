@@ -14,21 +14,26 @@ const preTournamentOdds={"Alan Soutar":-175,"Alexander Merkx":155,"Andrew Gildin
 let formPromise, matchDialog, lastMatchIndex=null, todaySearch="";
 function loadForm(){return formPromise||(formPromise=fetch("data/world-championship-form-2027.json").then(r=>{if(!r.ok)throw Error("Form data unavailable");return r.json()}).catch(()=>null))}
 function oddsLabel(n){const v=preTournamentOdds[name(n)];return v===undefined?"—":v>0?"+"+v:String(v)}
-function formChart(n,entry,low,high,color){
- const matches=(entry?.matches||[]).slice(0,10).reverse(), count=matches.length;
- const width=340,height=150,left=34,right=12,top=12,bottom=26;
- const x=i=>left+(i+10-count)*(width-left-right)/9,y=v=>top+(high-v)*(height-top-bottom)/(high-low);
+function formChart(players,entries,low,high){
+ const colors=["#79d6a2","#efc65d"], series=players.map((n,j)=>({name:n,color:colors[j],matches:(entries[j]?.matches||[]).slice(0,10).reverse()}));
+ if(!series.some(s=>s.matches.length))return '<section class="wc-form-card"><p class="wc-note">No verified match averages in this snapshot.</p></section>';
+ const width=380,height=175,left=34,right=12,top=12,bottom=27;
+ const x=i=>left+i*(width-left-right)/9,y=v=>top+(high-v)*(height-top-bottom)/(high-low);
  const ticks=Array.from({length:5},(_,i)=>low+(high-low)*i/4);
  const grid=ticks.map(v=>'<line x1="'+left+'" y1="'+y(v)+'" x2="'+(width-right)+'" y2="'+y(v)+'" stroke="#52665a" stroke-opacity=".45"/><text x="'+(left-5)+'" y="'+(y(v)+4)+'" text-anchor="end">'+Math.round(v)+'</text>').join("");
- const path=matches.map((m,i)=>x(i)+","+y(m.avg)).join(" ");
- const dots=matches.map((m,i)=>'<circle cx="'+x(i)+'" cy="'+y(m.avg)+'" r="3.5" fill="'+color+'" stroke="#17231e" stroke-width="1"><title>'+esc(m.date+" · vs "+m.opponent+" · "+m.avg.toFixed(2))+'</title></circle>').join("");
- const labels=matches.map((m,i)=>'<text x="'+x(i)+'" y="'+(height-7)+'" text-anchor="middle">'+(i+1)+'</text>').join("");
- const mean=count?(matches.reduce((sum,m)=>sum+m.avg,0)/count).toFixed(2):"—";
- const chart='<section class="wc-form-card"><div class="wc-form-title"><h3>'+esc(n)+'</h3><span><b>'+mean+'</b> mean of '+count+'</span></div>'+
- (count?'<svg class="wc-form-chart" viewBox="0 0 '+width+' '+height+'" role="img" aria-label="'+esc(n+" three-dart averages, oldest to newest")+'">'+grid+'<polyline fill="none" stroke="'+color+'" stroke-width="2.5" points="'+path+'"/>'+dots+labels+'</svg><p class="wc-note wc-chart-caption">Oldest → newest · three-dart average</p>':'<p class="wc-note">No verified match averages in this snapshot.</p>')+'</section>';
- const history='<section class="wc-form-card"><h3>'+esc(n)+' · opponents</h3>'+(count?'<ol class="wc-form-history">'+matches.map(m=>'<li><div><strong>'+esc(m.opponent)+'</strong><small>'+esc(m.date+' · '+m.event+(m.source?' · '+m.source:''))+'</small></div><b>'+m.avg.toFixed(2)+'</b></li>').join("")+'</ol>':'<p class="wc-note">No verified match averages in this snapshot.</p>')+
+ const labels=Array.from({length:10},(_,i)=>'<text x="'+x(i)+'" y="'+(height-7)+'" text-anchor="middle">'+(i+1)+'</text>').join("");
+ const lines=series.map((s,j)=>{const offset=10-s.matches.length;
+ const path=s.matches.map((m,i)=>x(i+offset)+","+y(m.avg)).join(" ");
+ const dots=s.matches.map((m,i)=>{const px=x(i+offset),py=y(m.avg),title='<title>'+esc(s.name+" · "+m.date+" · vs "+m.opponent+" · "+m.avg.toFixed(2))+'</title>';return j?'<rect x="'+(px-3)+'" y="'+(py-3)+'" width="6" height="6" rx="1" fill="'+s.color+'" stroke="#17231e" stroke-width="1">'+title+'</rect>':'<circle cx="'+px+'" cy="'+py+'" r="3.5" fill="'+s.color+'" stroke="#17231e" stroke-width="1">'+title+'</circle>'}).join("");
+ return '<polyline fill="none" stroke="'+s.color+'" stroke-width="2.5" '+(j?'stroke-dasharray="6 3" ':'')+'points="'+path+'"/>'+dots}).join("");
+ const legend=series.map((s,j)=>{const count=s.matches.length,mean=count?(s.matches.reduce((sum,m)=>sum+m.avg,0)/count).toFixed(2):"—";return '<div style="min-width:0;display:flex;align-items:flex-start;gap:7px"><span aria-hidden="true" style="flex:0 0 20px;margin-top:9px;border-top:3px '+(j?'dashed':'solid')+' '+s.color+'"></span><div style="min-width:0"><strong style="color:'+s.color+';overflow-wrap:anywhere">'+esc(s.name)+'</strong><small style="display:block;color:#b7c4b8;margin-top:3px">'+mean+' · mean of '+count+'</small></div></div>'}).join("");
+ return '<section class="wc-form-card"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;font-size:13px">'+legend+'</div><svg class="wc-form-chart" style="max-width:660px;margin-inline:auto" viewBox="0 0 '+width+' '+height+'" role="img" aria-label="'+esc(players.join(" and ")+" three-dart averages, oldest to newest")+'">'+grid+lines+labels+'</svg><p class="wc-note wc-chart-caption">Match 1–10 · oldest → newest · three-dart average</p></section>';
+}
+function formHistory(n,entry){
+ const matches=(entry?.matches||[]).slice(0,10).reverse(),count=matches.length;
+ return '<section class="wc-form-card"><h3>'+esc(n)+' · opponents</h3>'+(count?'<ol class="wc-form-history">'+matches.map(m=>'<li><div><strong>'+esc(m.opponent)+'</strong><small>'+esc(m.date+' · '+m.event+(m.source?' · '+m.source:''))+'</small></div><b>'+m.avg.toFixed(2)+'</b></li>').join("")+'</ol>':'<p class="wc-note">No verified match averages in this snapshot.</p>')+
  (entry?.note?'<p class="wc-note">'+esc(entry.note)+'</p>':'')+(entry?.source?'<a class="wc-form-source" href="'+esc(entry.source)+'" target="_blank" rel="noopener">Source: Darts Orakel ↗</a>':'')+(entry?.secondarySource?' <a class="wc-form-source" href="'+esc(entry.secondarySource)+'" target="_blank" rel="noopener">Mastercaller ↗</a>':'')+'</section>';
- return {chart,history};
+
 }
 function ensureDialog(){
  if(matchDialog)return matchDialog;
@@ -55,8 +60,8 @@ async function openMatch(i){
  if(high-low<20){low-=5;high+=10}
  // Use a shared scale with labels at integer five-point intervals.
  high=low+Math.ceil((high-low)/20)*20;
- const cards=p.map((n,j)=>formChart(n,entries[j],low,high,j?"#efc65d":"#79d6a2"));
- body.innerHTML=odds+'<section><h3>Recent form · last 10 recorded averages</h3><p class="wc-note">'+(data?'Static snapshot · '+esc(data.asOf)+' · latest published matches with recorded averages; both charts use the same scale.':'Saved match histories unavailable. Please reload the page.')+'</p><div class="wc-form-grid">'+cards.map(c=>c.chart).join("")+'</div><div class="wc-form-grid">'+cards.map(c=>c.history).join("")+'</div></section>';
+ const chart=formChart(p,entries,low,high),histories=p.map((n,j)=>formHistory(n,entries[j]));
+ body.innerHTML=odds+'<section><h3>Recent form · last 10 recorded averages</h3><p class="wc-note">'+(data?'Static snapshot · '+esc(data.asOf)+' · latest published matches with recorded averages; both players share one comparison chart.':'Saved match histories unavailable. Please reload the page.')+'</p>'+chart+'<div class="wc-form-grid">'+histories.join("")+'</div></section>';
 }
 function today(){
  const rows=draw.map((p,i)=>{let k=key(0,i),v=results[k],w=actual[k];return '<button type="button" class="wc-match" data-match="'+i+'" aria-label="Match '+(i+1)+': '+esc(p.map(name).join(" versus "))+' — view odds and form"><span class="wc-match-num">'+String(i+1).padStart(2,"0")+'</span><span class="wc-match-player '+(w===name(p[0])?"wc-win":"")+'">'+playerLabel(p[0])+'</span><span class="wc-match-vs">'+(w&&v.sets&&p.every(n=>Number.isInteger(v.sets[name(n)]))?esc(v.sets[name(p[0])]+"–"+v.sets[name(p[1])]):"vs")+'</span><span class="wc-match-player '+(w===name(p[1])?"wc-win":"")+'">'+playerLabel(p[1])+'</span><span class="wc-match-chevron" aria-hidden="true">›</span></button>'}).join("");
