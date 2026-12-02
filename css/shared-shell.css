@@ -64,3 +64,61 @@ body:has(#tournamentSelect) .control-bar:after{grid-column:1/-1;min-width:0;over
 .hero:not(.home-hero)>*{min-width:0}
 .hero:not(.home-hero) h1{overflow-wrap:anywhere}
 @media(max-width:900px){.hero:not(.home-hero){grid-template-columns:minmax(0,1fr)}}
+
+/* Consistent, compact page headers and grouped controls. */
+.hero:not(.home-hero){min-height:0;padding:22px 4px;gap:14px}
+.hero:not(.home-hero):not(:has(.hero-panel)){grid-template-columns:minmax(0,1fr)}
+.wc-tools{gap:8px}
+.wc-tools input,.wc-tools select,.wc-tools button{min-height:44px;font-size:14px;line-height:1.25}
+.wc-tools input,.wc-tools select{box-sizing:border-box}
+.wc-tools label>span{font-size:12px;font-weight:600;color:#bac8bd}
+.wc-tools.wc-shared-tools{display:grid;grid-template-columns:minmax(0,1fr) max-content minmax(0,1fr) max-content;align-items:end;padding:12px;border:1px solid #40574a;border-radius:9px;background:#101b16;gap:9px}
+.wc-tools.wc-shared-tools label,.wc-tools .wc-value-sort,.wc-tools .wc-draft-import{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;align-items:end}
+.wc-tools.wc-shared-tools input,.wc-tools.wc-shared-tools select,.wc-tools .wc-value-sort select,.wc-tools .wc-draft-import input{width:100%;min-width:0}
+.wc-shared-tools #submitBracket:not(:disabled){background:#356d47;border-color:#83d99c;font-weight:700}
+.wc-shared-tools #sharedStatus{grid-column:1/-1;margin:0;overflow-wrap:anywhere}
+.wc-shared-tools #sharedStatus:empty{display:none}
+.wc-lock-note{margin:6px 0 12px}
+.wc-today-tools input{width:min(100%,360px)}
+.wc-value-tools .wc-value-sort{flex:1;max-width:250px}
+.wc-value-tools #valueSearch{flex:1;max-width:360px;align-self:end}
+.wc-draft-tools #draftSearch{flex:1;min-width:170px;align-self:end}
+.wc-draft-tools .wc-draft-import{flex:1;max-width:280px}
+.wc-draft-tools button{align-self:end}
+@media(max-width:760px){
+ .wc-tools.wc-shared-tools{grid-template-columns:minmax(0,1fr) minmax(98px,auto)}
+ .wc-tools.wc-shared-tools label{width:100%;min-width:0}
+ .wc-tools.wc-shared-tools button{white-space:normal}
+ .wc-tools.wc-shared-tools input,.wc-tools.wc-shared-tools select,.wc-tools input[type=search],.wc-tools input:not([type]),.wc-value-tools select{font-size:16px}
+ .wc-tools.wc-predictor-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .wc-quarter-legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+ .wc-quarter-legend span{padding:6px;font-size:11px}
+ .wc-tools.wc-draft-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .wc-draft-tools #draftSearch,.wc-draft-tools .wc-draft-import{grid-column:1/-1;width:100%;min-width:0;max-width:none}
+ .wc-tools.wc-value-tools{display:grid;grid-template-columns:minmax(0,1fr)}
+ .wc-value-tools #valueSearch,.wc-value-tools .wc-value-sort{width:100%;max-width:none}
+ .wc-value-tools .wc-value-check{min-height:44px}
+ .player-tools{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+ .player-tools input,.player-tools select,.control-bar select{min-width:0;font-size:16px;min-height:44px;padding:10px;margin-top:0}
+ .control-bar{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .control-bar label{grid-column:1/-1;display:grid;gap:6px}
+ .control-bar .control-stat{min-width:0;overflow-wrap:anywhere}
+}
+@media(max-width:520px){
+ .site-shell>.topbar{gap:5px;padding:5px 3vw 7px}
+ .topbar .main-nav{gap:4px;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .topbar .main-nav a{min-height:42px;font-size:14px!important;line-height:1.1;padding:3px 2px!important}
+ .wc-tools.wc-shared-tools{padding:8px;gap:8px}
+ .wc-tools.wc-shared-tools button{padding:7px 8px;font-size:13px}
+ .wc-tools.wc-predictor-actions button{padding:8px 5px;font-size:13px}
+ .wc-today-tools input{width:100%}
+ .hero:not(.home-hero){padding:12px 4px}
+ .wc-metrics{gap:6px}
+ .wc-metrics div{padding:8px}
+ .wc-metrics strong{font-size:22px}
+}
+@media(max-width:360px){
+ .topbar .main-nav a{font-size:12px!important}
+ .wc-tools.wc-shared-tools{grid-template-columns:minmax(0,1fr) 94px}
+ .player-tools{grid-template-columns:minmax(0,1fr)}
+}
