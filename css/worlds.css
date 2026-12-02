@@ -54,3 +54,43 @@ body.wc-modal-open{overflow:hidden}
  .wc-form-grid{grid-template-columns:1fr}
  .wc-odds-grid>div,.wc-form-card{padding:9px}
 }
+
+/* Pre-tournament statistical value analysis. Each row is one player/opponent side. */
+.wc-value-warning{border:1px solid #9b803a;border-left:4px solid #e5b44d;background:#3e3420;padding:12px 14px;border-radius:8px;color:#f1e4c0;font-size:13px;line-height:1.6}
+.wc-value-warning strong{display:block;color:#ffdf91}
+.wc-value-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:16px 0}
+.wc-value-metrics>div{display:flex;flex-direction:column;gap:5px;background:#101b16;border:1px solid #40574a;border-radius:9px;padding:12px;min-width:0}
+.wc-value-metrics strong{font:800 28px/1.1 'Barlow Condensed',Inter,sans-serif;color:#f2f2e5;overflow-wrap:anywhere}
+.wc-value-metrics small{font-size:11px;color:#b6c9b9}
+.wc-value-metrics span{font-size:11px;color:#a6afa7;overflow-wrap:anywhere}
+.wc-value-method{border:1px solid #40574a;border-radius:8px;padding:12px;margin:14px 0;background:#101b16}
+.wc-value-method summary{font-weight:700;cursor:pointer;color:#d9c89b}
+.wc-value-method p{font-size:13px;margin:10px 0}
+.wc-value-method a{color:#9dd8b6;text-decoration:underline}
+.wc-value-tools{align-items:center}
+.wc-value-tools .wc-value-check{display:flex;align-items:center;gap:6px}
+.wc-value-check input{width:18px;height:18px;accent-color:#79d6a2;flex:none!important}
+.wc-value-head,.world-panel .wc-value-row{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1.2fr) minmax(0,.7fr) minmax(0,1.15fr) minmax(0,1.13fr) minmax(0,.8fr) minmax(0,.76fr);gap:8px;align-items:center;padding:10px 9px;text-align:left;font-variant-numeric:tabular-nums}
+.wc-value-head{font-size:10px;font-weight:700;letter-spacing:.03em;color:#b6c9b9;background:#0f1b15;border-radius:7px}
+.world-panel .wc-value-row{width:100%;border:0;border-bottom:1px solid #40574a;border-radius:4px;background:transparent;color:#f2f2e5;font-size:13px;line-height:1.35;cursor:pointer}
+.world-panel .wc-value-row:hover,.world-panel .wc-value-row:focus-visible{background:#24392e;outline:1px solid #79d6a2}
+.wc-value-row>span{min-width:0;overflow-wrap:anywhere}
+.wc-value-row strong{display:block;font-size:13px;font-weight:700}
+.wc-value-row small{display:block;color:#b6c9b9;font-size:10px;margin-top:3px}
+.wc-value-row .wc-value-mobile-label{display:none}
+.wc-value-row .wc-value-player strong{font-size:14px}
+.wc-value-positive{color:#92e4ad}
+.wc-value-negative{color:#ffad9e}
+.wc-value-price{color:#e5b44d}
+@media(max-width:760px){
+ .wc-value-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .wc-value-head{display:none}
+ #valueRows{display:grid;gap:8px}
+ .world-panel .wc-value-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;background:#101b16;border:1px solid #40574a;border-radius:9px;padding:10px}
+ .wc-value-row .wc-value-player{grid-column:1/-1;border-bottom:1px solid #40574a;padding-bottom:7px}
+ .wc-value-row .wc-value-mobile-label{display:block;margin:0 0 3px;color:#b6c9b9;text-transform:uppercase;font-size:9px;letter-spacing:.03em}
+ .wc-value-row .wc-value-player strong{font-size:15px}
+ .wc-value-metrics strong{font-size:23px}
+}
+.wc-value-tools .wc-value-check{flex-wrap:nowrap;justify-content:flex-start}
+.wc-value-tools .wc-value-check input{width:18px!important;min-width:18px;max-width:18px;flex:0 0 18px!important;margin:0}

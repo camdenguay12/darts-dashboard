@@ -10,7 +10,7 @@ body{min-width:0;font-family:Inter,system-ui,sans-serif}
 .mini-oche-logo>em{font-style:normal;font-size:11px;letter-spacing:.1em;background:#d72c32;padding:4px 5px;border-radius:2px}
 .mini-oche-logo>i{position:absolute;left:25px;top:50%;width:43px;height:2px;background:linear-gradient(90deg,transparent,#efe6c7,#d72c32);transform:rotate(-10deg)}
 .mini-oche-logo>i:after{content:'';position:absolute;right:-6px;top:-3px;border-left:8px solid #d72c32;border-top:4px solid transparent;border-bottom:4px solid transparent}
-.topbar .main-nav{display:grid!important;grid-template-columns:repeat(5,max-content);align-items:stretch;justify-content:end;gap:6px;min-width:0;width:auto;flex:1}
+.topbar .main-nav{display:grid!important;grid-template-columns:repeat(6,max-content);align-items:stretch;justify-content:end;gap:6px;min-width:0;width:auto;flex:1}
 .topbar .main-nav a{display:flex;align-items:center;justify-content:center;min-width:0!important;min-height:42px;padding:8px 14px!important;font:700 18px/1.05 'Barlow Condensed',Inter,sans-serif!important;text-align:center;white-space:normal;overflow-wrap:normal;color:#d9d7ca}
 .topbar .main-nav a.active,.topbar .main-nav a:hover{background:var(--red);color:white}
 .topbar a:focus-visible,.wc-match:focus-visible,.wc-modal-close:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
@@ -25,9 +25,9 @@ main>*{min-width:0}
 .wc-roster li{gap:8px}
 .player-profile-card{min-width:0}
 .player-profile-card>div{min-width:0;overflow-wrap:anywhere}
-@media(max-width:900px){
+@media(max-width:1120px){
  .site-shell>.topbar{flex-direction:column;gap:5px;padding:8px 3vw;min-height:0}
- .topbar .main-nav{grid-template-columns:repeat(5,minmax(0,1fr));width:100%;justify-content:stretch;gap:3px}
+ .topbar .main-nav{grid-template-columns:repeat(6,minmax(0,1fr));width:100%;justify-content:stretch;gap:3px}
  .topbar .main-nav a{font-size:clamp(12px,2.3vw,17px)!important;min-height:44px;padding:5px 3px!important}
  .topbar .brand{min-height:29px}
  .site-shell>main{padding:16px 0 42px!important}
@@ -58,8 +58,8 @@ h1,h2,h3{font-family:'Barlow Condensed',Inter,Arial,sans-serif}
 .control-bar>*{min-width:0}
 body:has(#tournamentSelect) .control-bar:after{grid-column:1/-1;min-width:0;overflow-wrap:anywhere}
 @media(max-width:900px){.control-bar{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:520px){.topbar .main-nav{grid-template-columns:.8fr 1.2fr 1.1fr 1.1fr 1fr}.topbar .main-nav a{padding:4px 1px!important;font-size:11px!important}}
-@media(max-width:360px){.topbar .main-nav{grid-template-columns:repeat(6,minmax(0,1fr))}.topbar .main-nav a{grid-column:span 2;font-size:13px!important;min-height:40px}.topbar .main-nav a:nth-child(n+4){grid-column:span 3}}
+@media(max-width:520px){.topbar .main-nav{grid-template-columns:repeat(3,minmax(0,1fr))}.topbar .main-nav a{padding:4px 1px!important;font-size:13px!important}}
+@media(max-width:360px){.topbar .main-nav a{font-size:12px!important;min-height:40px}}
 .hero:not(.home-hero){grid-template-columns:minmax(0,1fr) minmax(0,390px)}
 .hero:not(.home-hero)>*{min-width:0}
 .hero:not(.home-hero) h1{overflow-wrap:anywhere}
