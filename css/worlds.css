@@ -94,3 +94,32 @@ body.wc-modal-open{overflow:hidden}
 }
 .wc-value-tools .wc-value-check{flex-wrap:nowrap;justify-content:flex-start}
 .wc-value-tools .wc-value-check input{width:18px!important;min-width:18px;max-width:18px;flex:0 0 18px!important;margin:0}
+
+/* Short explanation and standalone ranking above the full analysis. */
+.wc-value-summary,.wc-value-leaderboard{border:1px solid #40574a;border-radius:9px;background:#101b16;margin:14px 0;padding:12px}
+.wc-value-summary h3,.wc-value-leaderboard h3{font-size:22px;margin:0 0 7px}
+.wc-value-summary p{font-size:13px;line-height:1.55;margin:6px 0;color:#c7d3c9;overflow-wrap:anywhere}
+.wc-value-summary p b{color:#f2f2e5}
+.wc-value-leaderboard-title p{margin:5px 0 12px}
+.wc-value-top-head,.world-panel .wc-value-top-row{display:grid;grid-template-columns:32px minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) minmax(0,.85fr);gap:8px;align-items:center;padding:9px 8px;text-align:left;font-variant-numeric:tabular-nums}
+.wc-value-top-head{font-size:10px;font-weight:700;color:#b6c9b9;background:#17231e;border-radius:5px}
+.world-panel .wc-value-top-row{width:100%;border:0;border-bottom:1px solid #40574a;background:transparent;color:#f2f2e5;border-radius:4px;font-size:13px;min-height:46px;line-height:1.3;cursor:pointer}
+.world-panel .wc-value-top-row:last-child{border-bottom:0}
+.world-panel .wc-value-top-row:hover,.world-panel .wc-value-top-row:focus-visible{background:#24392e;outline:1px solid #79d6a2}
+.wc-value-top-row>span{min-width:0;overflow-wrap:anywhere}
+.wc-value-top-row strong{display:block}
+.wc-value-top-row small{display:block;color:#b6c9b9;font-size:10px;margin-top:3px}
+.wc-value-top-rank{font-weight:800;color:#b6c9b9}
+.wc-value-top-row:nth-child(-n+3) .wc-value-top-rank{color:#e5b44d}
+.wc-value-top-gap{font-size:14px;text-align:right}
+.wc-value-top-head>span:last-child{text-align:right}
+.wc-value-top-row .wc-value-top-mobile{display:none}
+.wc-value-full-heading{margin:18px 0 8px}
+@media(max-width:520px){
+ .wc-value-summary,.wc-value-leaderboard{padding:9px}
+ .wc-value-top-head,.world-panel .wc-value-top-row{grid-template-columns:19px minmax(0,1.6fr) minmax(0,.85fr) minmax(0,.9fr);gap:5px;padding:8px 3px}
+ .wc-value-top-scoring{display:none}
+ .wc-value-top-row .wc-value-top-mobile{display:block;color:#c7d3c9}
+ .wc-value-top-row,.wc-value-top-gap{font-size:12px}
+ .wc-value-top-row small{font-size:9px}
+}
