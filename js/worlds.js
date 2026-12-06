@@ -151,7 +151,7 @@ async function loadEntries(){
   });
   entriesLoaded=true;
   if(sharedMessage.startsWith("Unable to load shared brackets"))sharedMessage="";
-  if(viewId){const entry=entries.find(x=>x.id===viewId);if(entry){picks={...entry.picks};sharedMessage="Viewing "+entry.name+"\\x27s saved bracket · "+Object.keys(entry.picks).length+" picks · read-only."}else{viewId="";picks={...own};sharedMessage="Saved bracket no longer listed; returned to your local draft."}}
+  if(viewId){const entry=entries.find(x=>x.id===viewId);if(entry){picks={...entry.picks};sharedMessage="Viewing "+entry.name+"'s saved bracket · "+Object.keys(entry.picks).length+" picks · read-only."}else{viewId="";picks={...own};sharedMessage="Saved bracket no longer listed; returned to your local draft."}}
   else{
    const entry=ownEntry();
    if(entry&&!ownDirty&&!samePicks(own,entry.picks)){
