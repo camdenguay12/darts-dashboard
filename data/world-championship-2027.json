@@ -382,7 +382,127 @@
       ],
       "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
       "date": "2026-12-11"
+    },
+    "0-3": {
+      "status": "final",
+      "winner": "Scott Williams",
+      "sets": {
+        "Scott Williams": 3,
+        "Jeffrey de Zwaan": 0
+      },
+      "legs": {
+        "Scott Williams": 9,
+        "Jeffrey de Zwaan": 3
+      },
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship/2027/scott-williams-v-jeffrey-de-zwaan/",
+      "date": "2026-12-12"
+    },
+    "0-10": {
+      "status": "final",
+      "winner": "Jack Drayton",
+      "sets": {
+        "Cameron Menzies": 0,
+        "Jack Drayton": 3
+      },
+      "legs": {
+        "Cameron Menzies": 4,
+        "Jack Drayton": 9
+      },
+      "setLegs": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship/2027/cameron-menzies-v-jack-drayton/",
+      "date": "2026-12-12"
+    },
+    "0-13": {
+      "status": "final",
+      "winner": "Callan Rydz",
+      "sets": {
+        "Callan Rydz": 3,
+        "Kaya Baysal": 0
+      },
+      "legs": {
+        "Callan Rydz": 9,
+        "Kaya Baysal": 5
+      },
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship/2027/callan-rydz-v-kaya-baysal/",
+      "date": "2026-12-12"
+    },
+    "0-60": {
+      "status": "final",
+      "winner": "Wessel Nijman",
+      "sets": {
+        "Wessel Nijman": 3,
+        "Jamai van den Herik": 2
+      },
+      "legs": {
+        "Wessel Nijman": 11,
+        "Jamai van den Herik": 8
+      },
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/wessel-nijman-vs-jamai-van-den-herik-104681",
+      "date": "2026-12-12"
     }
   },
-  "updatedAt": "2026-12-12T02:31:46.805Z"
+  "updatedAt": "2026-12-12T16:59:24.085Z"
 }
