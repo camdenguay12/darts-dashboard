@@ -165,3 +165,25 @@ body.wc-modal-open{overflow:hidden}
 .wc-fantasy-out-label{color:#ffb4b0;font-size:10px;font-weight:800;letter-spacing:.03em}
 .wc-fantasy-champion{color:#e5b44d;font-weight:800;font-size:10px}
 @media(max-width:520px){.wc-fantasy-summary{padding:10px}.wc-fantasy-total strong{font-size:36px}.wc-fantasy-teams article{padding:10px}.wc-fantasy-teams .wc-roster li{padding:7px 5px}}
+
+/* Live bracket accuracy leaderboard */
+.wc-bracket-leaderboard{margin:12px 0 16px;border:1px solid #806d3d;background:#101b16;border-radius:10px;overflow:hidden}
+.wc-bracket-leaderboard summary{cursor:pointer;padding:13px 15px;color:#e5b44d;list-style:none;position:relative;padding-right:40px;display:grid;gap:4px}
+.wc-bracket-leaderboard summary::-webkit-details-marker{display:none}
+.wc-bracket-leaderboard summary::after{content:"▸";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:20px}
+.wc-bracket-leaderboard[open] summary::after{content:"▾"}
+.wc-leader-kicker{font-size:10px;font-weight:800;letter-spacing:.09em;color:#e5b44d}
+.wc-bracket-leaderboard summary strong{font:800 27px/1.1 'Barlow Condensed',Inter,sans-serif;overflow-wrap:anywhere}
+.wc-bracket-leaderboard summary small{font-size:12px;color:#bec9bd}
+.wc-leader-body{padding:0 12px 8px}
+.wc-leader-columns,.world-panel .wc-leader-row{display:grid;grid-template-columns:36px minmax(0,1fr) minmax(56px,auto) 65px;align-items:center;gap:8px;text-align:left;padding:8px 9px;font-variant-numeric:tabular-nums}
+.wc-leader-columns{font-weight:700;font-size:10px;color:#b6c9b9}
+.wc-leader-columns span:last-child,.wc-leader-row strong{text-align:right}
+.world-panel .wc-leader-row{width:100%;background:transparent;border:0;border-bottom:1px solid #34433c;color:#f2f2e5;font-size:13px;border-radius:4px;line-height:1.3}
+.wc-leader-row>span{min-width:0;overflow-wrap:anywhere}
+.wc-leader-row small{display:block;font-size:9px;font-weight:800;color:#b6c9b9;margin-top:2px}
+.world-panel .wc-leader-row.wc-leader-first{background:#302a17;color:#ffdc83;border-bottom-color:#665532}
+.wc-leader-first small{color:#e5b44d}
+.world-panel .wc-leader-row:hover,.world-panel .wc-leader-row:focus-visible{outline:1px solid #e5b44d}
+.wc-leader-body p{margin:8px 6px 2px;font-size:11px}
+@media(max-width:520px){.wc-bracket-leaderboard summary{padding:10px 33px 10px 11px}.wc-bracket-leaderboard summary strong{font-size:24px}.wc-leader-body{padding:0 5px 6px}.wc-leader-columns,.world-panel .wc-leader-row{grid-template-columns:27px minmax(0,1fr) 48px 57px;padding:8px 5px;gap:6px}.wc-leader-columns{font-size:9px}}
