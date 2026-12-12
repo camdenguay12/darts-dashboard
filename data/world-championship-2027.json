@@ -258,6 +258,131 @@
       "Lisa Ashton"
     ]
   ],
-  "results": {},
-  "updatedAt": null
+  "results": {
+    "0-2": {
+      "status": "final",
+      "winner": "Joe Cullen",
+      "sets": {
+        "Joe Cullen": 3,
+        "Tommy Morris": 1
+      },
+      "legs": {
+        "Joe Cullen": 10,
+        "Tommy Morris": 5
+      },
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/news/joe-cullen-beats-tommy-morris-world-darts-championship-2027-opener-result/",
+      "date": "2026-12-11"
+    },
+    "0-61": {
+      "status": "final",
+      "winner": "Max Hopp",
+      "sets": {
+        "Max Hopp": 3,
+        "Greg Ritchie": 2
+      },
+      "legs": {
+        "Max Hopp": 11,
+        "Greg Ritchie": 8
+      },
+      "setLegs": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://www.sport1.de/daten/darts-sport/pdc-darts-wm/live-ticker/sr%3Asport_event%3A77222280/statistik",
+      "date": "2026-12-11"
+    },
+    "0-0": {
+      "status": "final",
+      "winner": "Luke Littler",
+      "sets": {
+        "Luke Littler": 3,
+        "Christian Kist": 0
+      },
+      "legs": {
+        "Luke Littler": 9,
+        "Christian Kist": 3
+      },
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "source": "https://www.skysports.com/darts/news/13622805/world-darts-championship-2027-luke-littler-opens-title-defence-with-dominant-win-over-christian-kist",
+      "date": "2026-12-11"
+    },
+    "0-11": {
+      "status": "final",
+      "winner": "Jeffrey de Graaf",
+      "sets": {
+        "Jeffrey de Graaf": 3,
+        "David Fidler": 0
+      },
+      "legs": {
+        "Jeffrey de Graaf": 9,
+        "David Fidler": 4
+      },
+      "setLegs": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+      "date": "2026-12-11"
+    }
+  },
+  "updatedAt": "2026-12-12T02:31:46.805Z"
 }
