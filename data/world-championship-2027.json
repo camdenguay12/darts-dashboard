@@ -754,7 +754,123 @@
       ],
       "source": "https://www.dartsuk.co.uk/world-darts-championship/2027/chris-dobey-v-cor-dekker/",
       "date": "2026-12-13"
+    },
+    "0-43": {
+      "status": "final",
+      "winner": "Paolo Nebrida",
+      "sets": {
+        "Madars Razma": 1,
+        "Paolo Nebrida": 3
+      },
+      "legs": {
+        "Madars Razma": 7,
+        "Paolo Nebrida": 10
+      },
+      "setLegs": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "source": "https://www.dartfreakz.nl/pdc2/pdc-wk-avond-3-van-veen-geeft-krueger-dartsles-van-der-velde-geen-partij-voor-anderson",
+      "date": "2026-12-13"
+    },
+    "0-45": {
+      "status": "final",
+      "winner": "Lukas Wenig",
+      "sets": {
+        "Lukas Wenig": 3,
+        "Vicky Pruim": 0
+      },
+      "legs": {
+        "Lukas Wenig": 9,
+        "Vicky Pruim": 1
+      },
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://www.dartsuk.co.uk/world-darts-championship/2027/lukas-wenig-v-vicky-pruim/",
+      "date": "2026-12-13"
+    },
+    "0-32": {
+      "status": "final",
+      "winner": "Gian van Veen",
+      "sets": {
+        "Gian van Veen": 3,
+        "Fred Krueger": 0
+      },
+      "legs": {
+        "Gian van Veen": 9,
+        "Fred Krueger": 0
+      },
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://www.dartsuk.co.uk/world-darts-championship/2027/gian-van-veen-v-fred-krueger/",
+      "date": "2026-12-13"
+    },
+    "0-38": {
+      "status": "final",
+      "winner": "Gary Anderson",
+      "sets": {
+        "Gary Anderson": 3,
+        "Jurjen van der Velde": 0
+      },
+      "legs": {
+        "Gary Anderson": 9,
+        "Jurjen van der Velde": 0
+      },
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://www.dartsuk.co.uk/world-darts-championship/2027/gary-anderson-v-jurjen-van-der-velde/",
+      "date": "2026-12-13"
     }
   },
-  "updatedAt": "2026-12-13T17:03:45.577Z"
+  "updatedAt": "2026-12-13T23:55:57.387Z"
 }
