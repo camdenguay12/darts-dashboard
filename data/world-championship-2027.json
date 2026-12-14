@@ -870,7 +870,123 @@
       ],
       "source": "https://www.dartsuk.co.uk/world-darts-championship/2027/gary-anderson-v-jurjen-van-der-velde/",
       "date": "2026-12-13"
+    },
+    "0-27": {
+      "status": "final",
+      "winner": "Haruki Muramatsu",
+      "sets": {
+        "Kim Huybrechts": 0,
+        "Haruki Muramatsu": 3
+      },
+      "legs": {
+        "Kim Huybrechts": 3,
+        "Haruki Muramatsu": 9
+      },
+      "setLegs": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship/2027/kim-huybrechts-v-haruki-muramatsu/",
+      "date": "2026-12-14"
+    },
+    "0-14": {
+      "status": "final",
+      "winner": "Rob Cross",
+      "sets": {
+        "Rob Cross": 3,
+        "Derek Coulson": 0
+      },
+      "legs": {
+        "Rob Cross": 9,
+        "Derek Coulson": 5
+      },
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship/2027/rob-cross-v-derek-coulson/",
+      "date": "2026-12-14"
+    },
+    "0-40": {
+      "status": "final",
+      "winner": "Ross Smith",
+      "sets": {
+        "Ross Smith": 3,
+        "Rusty-Jake Rodriguez": 1
+      },
+      "legs": {
+        "Ross Smith": 11,
+        "Rusty-Jake Rodriguez": 5
+      },
+      "setLegs": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "source": "https://dartscores.co.uk/live",
+      "date": "2026-12-14"
+    },
+    "0-39": {
+      "status": "final",
+      "winner": "Michael Smith",
+      "sets": {
+        "Michael Smith": 3,
+        "Brody Klinge": 0
+      },
+      "legs": {
+        "Michael Smith": 9,
+        "Brody Klinge": 1
+      },
+      "setLegs": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship/2027/michael-smith-v-brody-klinge/",
+      "date": "2026-12-14"
     }
   },
-  "updatedAt": "2026-12-13T23:55:57.387Z"
+  "updatedAt": "2026-12-14T23:57:26.635Z"
 }
