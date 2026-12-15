@@ -986,7 +986,131 @@
       ],
       "source": "https://dartsuk.co.uk/world-darts-championship/2027/michael-smith-v-brody-klinge/",
       "date": "2026-12-14"
+    },
+    "0-37": {
+      "status": "final",
+      "winner": "Justin Hood",
+      "sets": {
+        "Justin Hood": 3,
+        "Daniel Larsson": 1
+      },
+      "legs": {
+        "Justin Hood": 9,
+        "Daniel Larsson": 5
+      },
+      "setLegs": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/justin-hood-vs-daniel-larsson-104638",
+      "date": "2026-12-15"
+    },
+    "0-34": {
+      "status": "final",
+      "winner": "Daryl Gurney",
+      "sets": {
+        "Daryl Gurney": 3,
+        "Andras Borbely": 0
+      },
+      "legs": {
+        "Daryl Gurney": 9,
+        "Andras Borbely": 2
+      },
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/daryl-gurney-vs-andras-borbely-104632",
+      "date": "2026-12-15"
+    },
+    "0-49": {
+      "status": "final",
+      "winner": "Alan Soutar",
+      "sets": {
+        "Alan Soutar": 3,
+        "Alexander Merkx": 0
+      },
+      "legs": {
+        "Alan Soutar": 9,
+        "Alexander Merkx": 6
+      },
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/alan-soutar-vs-alexander-merkx-104662",
+      "date": "2026-12-15"
+    },
+    "0-52": {
+      "status": "final",
+      "winner": "Ryan Searle",
+      "sets": {
+        "Ryan Searle": 3,
+        "Tom Sykes": 2
+      },
+      "legs": {
+        "Ryan Searle": 14,
+        "Tom Sykes": 11
+      },
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/ryan-searle-vs-thomas-sykes-104666",
+      "date": "2026-12-15"
     }
   },
-  "updatedAt": "2026-12-14T23:57:26.635Z"
+  "updatedAt": "2026-12-15T17:02:20.771Z"
 }
