@@ -1110,7 +1110,147 @@
       ],
       "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/ryan-searle-vs-thomas-sykes-104666",
       "date": "2026-12-15"
+    },
+    "0-25": {
+      "status": "final",
+      "winner": "Archie Self",
+      "sets": {
+        "Cristo Reyes": 1,
+        "Archie Self": 3
+      },
+      "legs": {
+        "Cristo Reyes": 6,
+        "Archie Self": 11
+      },
+      "setLegs": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/cristo-reyes-vs-archie-self-104614",
+      "date": "2026-12-15"
+    },
+    "0-21": {
+      "status": "final",
+      "winner": "Charlie Manby",
+      "sets": {
+        "James Hurrell": 2,
+        "Charlie Manby": 3
+      },
+      "legs": {
+        "James Hurrell": 11,
+        "Charlie Manby": 15
+      },
+      "setLegs": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/james-hurrell-vs-charlie-manby-104606",
+      "date": "2026-12-15"
+    },
+    "0-24": {
+      "status": "final",
+      "winner": "Joe Hunt",
+      "sets": {
+        "Jonny Clayton": 2,
+        "Joe Hunt": 3
+      },
+      "legs": {
+        "Jonny Clayton": 11,
+        "Joe Hunt": 10
+      },
+      "setLegs": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/jonny-clayton-vs-joe-hunt-104610",
+      "date": "2026-12-15"
+    },
+    "0-62": {
+      "status": "final",
+      "winner": "Damon Heta",
+      "sets": {
+        "Damon Heta": 3,
+        "Anton Ostlund": 2
+      },
+      "legs": {
+        "Damon Heta": 11,
+        "Anton Ostlund": 9
+      },
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/damon-heta-vs-anton-ostlund-104685",
+      "date": "2026-12-15"
     }
   },
-  "updatedAt": "2026-12-15T17:02:20.771Z"
+  "updatedAt": "2026-12-16T00:03:50.370Z"
 }
