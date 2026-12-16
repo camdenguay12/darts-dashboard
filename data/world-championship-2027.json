@@ -1250,7 +1250,127 @@
       ],
       "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/damon-heta-vs-anton-ostlund-104685",
       "date": "2026-12-15"
+    },
+    "0-31": {
+      "status": "final",
+      "winner": "Christian Perez",
+      "sets": {
+        "Sebastian Bialecki": 1,
+        "Christian Perez": 3
+      },
+      "legs": {
+        "Sebastian Bialecki": 6,
+        "Christian Perez": 9
+      },
+      "setLegs": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/sebastian-bialecki-vs-christian-perez-104624",
+      "date": "2026-12-16"
+    },
+    "0-41": {
+      "status": "final",
+      "winner": "Rob Owen",
+      "sets": {
+        "Rob Owen": 3,
+        "David Cameron": 0
+      },
+      "legs": {
+        "Rob Owen": 9,
+        "David Cameron": 2
+      },
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/rob-owen-vs-david-cameron-104646",
+      "date": "2026-12-16"
+    },
+    "0-6": {
+      "status": "final",
+      "winner": "Kevin Doets",
+      "sets": {
+        "Kevin Doets": 3,
+        "Dawid Herberg": 0
+      },
+      "legs": {
+        "Kevin Doets": 9,
+        "Dawid Herberg": 3
+      },
+      "setLegs": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/kevin-doets-vs-dawid-herberg-104576",
+      "date": "2026-12-16"
+    },
+    "0-20": {
+      "status": "final",
+      "winner": "Adam Gawlas",
+      "sets": {
+        "Josh Rock": 1,
+        "Adam Gawlas": 3
+      },
+      "legs": {
+        "Josh Rock": 6,
+        "Adam Gawlas": 9
+      },
+      "setLegs": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/josh-rock-vs-adam-gawlas-104603",
+      "date": "2026-12-16"
     }
   },
-  "updatedAt": "2026-12-16T00:03:50.370Z"
+  "updatedAt": "2026-12-16T17:04:38.899Z"
 }
