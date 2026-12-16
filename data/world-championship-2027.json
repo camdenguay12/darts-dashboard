@@ -1372,5 +1372,61 @@
       "date": "2026-12-16"
     }
   },
-  "updatedAt": "2026-12-16T17:04:38.899Z"
+  "updatedAt": "2026-12-16T17:04:38.899Z",
+  "fantasyTeams": {
+    "Jackson": [
+      "Luke Littler",
+      "Gerwyn Price",
+      "Jonny Clayton",
+      "Michael van Gerwen",
+      "Ross Smith",
+      "James Wade",
+      "Danny Noppert",
+      "Luke Woodhouse",
+      "Josh Rock",
+      "Ryan Searle",
+      "Krzysztof Ratajski",
+      "Chris Dobey",
+      "Andrew Gilding",
+      "Damon Heta",
+      "Dirk van Duijvenbode",
+      "Mike De Decker",
+      "William O’Connor",
+      "Rob Cross",
+      "Sebastian Bialecki",
+      "Daryl Gurney",
+      "Ricardo Pietreczko",
+      "Michael Smith",
+      "Jeffrey de Graaf",
+      "Ritchie Edhouse",
+      "Mensur Suljovic"
+    ],
+    "Camden": [
+      "Luke Humphries",
+      "Gian van Veen",
+      "Wessel Nijman",
+      "Nathan Aspinall",
+      "Martin Schindler",
+      "Kevin Doets",
+      "Stephen Bunting",
+      "Jermaine Wattimena",
+      "Niels Zonneveld",
+      "Cameron Menzies",
+      "Tom Sykes",
+      "Justin Hood",
+      "Gary Anderson",
+      "Tommy Morris",
+      "Kim Huybrechts",
+      "Scott Williams",
+      "Ryan Joyce",
+      "Niko Springer",
+      "Henry Coates",
+      "Charlie Manby",
+      "Joe Cullen",
+      "Cam Crabtree",
+      "Ricky Evans",
+      "Keane Barry",
+      "Cristo Reyes"
+    ]
+  }
 }
