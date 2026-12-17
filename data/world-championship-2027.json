@@ -1370,9 +1370,133 @@
       ],
       "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/josh-rock-vs-adam-gawlas-104603",
       "date": "2026-12-16"
+    },
+    "0-29": {
+      "status": "final",
+      "winner": "Karel Sedlacek",
+      "sets": {
+        "Karel Sedlacek": 3,
+        "David Munyua": 0
+      },
+      "legs": {
+        "Karel Sedlacek": 9,
+        "David Munyua": 2
+      },
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship-2027/karel-sedlacek-v-david-munyua-result/",
+      "date": "2026-12-16"
+    },
+    "0-47": {
+      "status": "final",
+      "winner": "Raymond van Barneveld",
+      "sets": {
+        "Raymond van Barneveld": 3,
+        "Gemma Hayter": 1
+      },
+      "legs": {
+        "Raymond van Barneveld": 11,
+        "Gemma Hayter": 3
+      },
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship-2027/raymond-van-barneveld-v-gemma-hayter-result/",
+      "date": "2026-12-16"
+    },
+    "0-16": {
+      "status": "final",
+      "winner": "Luke Humphries",
+      "sets": {
+        "Luke Humphries": 3,
+        "Owen Bates": 0
+      },
+      "legs": {
+        "Luke Humphries": 9,
+        "Owen Bates": 2
+      },
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/luke-humphries-vs-owen-bates-104594",
+      "date": "2026-12-16"
+    },
+    "0-50": {
+      "status": "final",
+      "winner": "Niko Springer",
+      "sets": {
+        "Niko Springer": 3,
+        "Tom Bissell": 2
+      },
+      "legs": {
+        "Niko Springer": 13,
+        "Tom Bissell": 10
+      },
+      "setLegs": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/niko-springer-vs-tom-bissell-104663",
+      "date": "2026-12-16"
     }
   },
-  "updatedAt": "2026-12-16T17:04:38.899Z",
+  "updatedAt": "2026-12-17T00:05:49.144Z",
   "fantasyTeams": {
     "Jackson": [
       "Luke Littler",
