@@ -1494,9 +1494,129 @@
       ],
       "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/niko-springer-vs-tom-bissell-104663",
       "date": "2026-12-16"
+    },
+    "0-35": {
+      "status": "final",
+      "winner": "Mensur Suljovic",
+      "sets": {
+        "Mensur Suljovic": 3,
+        "Stef Kosters": 0
+      },
+      "legs": {
+        "Mensur Suljovic": 9,
+        "Stef Kosters": 1
+      },
+      "setLegs": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/mensur-suljovic-vs-stef-kosters-104634",
+      "date": "2026-12-17"
+    },
+    "0-19": {
+      "status": "final",
+      "winner": "Ritchie Edhouse",
+      "sets": {
+        "Ritchie Edhouse": 3,
+        "Darius Labanauskas": 1
+      },
+      "legs": {
+        "Ritchie Edhouse": 11,
+        "Darius Labanauskas": 4
+      },
+      "setLegs": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/ritchie-edhouse-vs-darius-labanauskas-104602",
+      "date": "2026-12-17"
+    },
+    "0-46": {
+      "status": "final",
+      "winner": "Dirk van Duijvenbode",
+      "sets": {
+        "Dirk van Duijvenbode": 3,
+        "Rudie van Staden": 1
+      },
+      "legs": {
+        "Dirk van Duijvenbode": 11,
+        "Rudie van Staden": 6
+      },
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/dirk-van-duijvenbode-vs-rudie-van-staden-104654",
+      "date": "2026-12-17"
+    },
+    "0-44": {
+      "status": "final",
+      "winner": "Stephen Bunting",
+      "sets": {
+        "Stephen Bunting": 3,
+        "Motomu Sakai": 0
+      },
+      "legs": {
+        "Stephen Bunting": 9,
+        "Motomu Sakai": 4
+      },
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/stephen-bunting-vs-motomu-sakai-104650",
+      "date": "2026-12-17"
     }
   },
-  "updatedAt": "2026-12-17T00:05:49.144Z",
+  "updatedAt": "2026-12-17T17:01:46.889Z",
   "fantasyTeams": {
     "Jackson": [
       "Luke Littler",
