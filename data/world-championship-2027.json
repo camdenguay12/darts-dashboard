@@ -1614,9 +1614,137 @@
       ],
       "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/stephen-bunting-vs-motomu-sakai-104650",
       "date": "2026-12-17"
+    },
+    "0-17": {
+      "status": "final",
+      "winner": "Bradley Brooks",
+      "sets": {
+        "Bradley Brooks": 3,
+        "Paul Krohne": 2
+      },
+      "legs": {
+        "Bradley Brooks": 12,
+        "Paul Krohne": 8
+      },
+      "setLegs": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://live.pdc.tv/news/2026/december/17/2026-27-paddy-power-world-darts-championship-day-seven-latest/",
+      "date": "2026-12-17"
+    },
+    "0-22": {
+      "status": "final",
+      "winner": "Jermaine Wattimena",
+      "sets": {
+        "Jermaine Wattimena": 3,
+        "Jesus Salate": 0
+      },
+      "legs": {
+        "Jermaine Wattimena": 9,
+        "Jesus Salate": 4
+      },
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "source": "https://dartscores.co.uk/live",
+      "date": "2026-12-17"
+    },
+    "0-48": {
+      "status": "final",
+      "winner": "Raymond Smith",
+      "sets": {
+        "Gerwyn Price": 2,
+        "Raymond Smith": 3
+      },
+      "legs": {
+        "Gerwyn Price": 10,
+        "Raymond Smith": 12
+      },
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/gerwyn-price-vs-raymond-smith-104657",
+      "date": "2026-12-17"
+    },
+    "0-23": {
+      "status": "final",
+      "winner": "Ricky Evans",
+      "sets": {
+        "Ricky Evans": 3,
+        "Darryl Pilgrim": 0
+      },
+      "legs": {
+        "Ricky Evans": 9,
+        "Darryl Pilgrim": 4
+      },
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/ricky-evans-vs-darryl-pilgrim-104609",
+      "date": "2026-12-17"
     }
   },
-  "updatedAt": "2026-12-17T17:01:46.889Z",
+  "updatedAt": "2026-12-18T00:00:13.137Z",
   "fantasyTeams": {
     "Jackson": [
       "Luke Littler",
