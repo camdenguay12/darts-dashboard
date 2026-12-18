@@ -1742,9 +1742,113 @@
       ],
       "source": "https://dartscores.co.uk/match-post/2026/pdc-world-darts-championship/last-128/ricky-evans-vs-darryl-pilgrim-104609",
       "date": "2026-12-17"
+    },
+    "0-51": {
+      "status": "final",
+      "winner": "Ryuta Arihara",
+      "sets": {
+        "Brendan Dolan": 2,
+        "Ryuta Arihara": 3
+      },
+      "legs": {
+        "Brendan Dolan": 14,
+        "Ryuta Arihara": 14
+      },
+      "setLegs": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship/2027/brendan-dolan-v-ryuta-arihara/",
+      "date": "2026-12-18"
+    },
+    "0-58": {
+      "status": "final",
+      "winner": "Ryan Joyce",
+      "sets": {
+        "Ryan Joyce": 3,
+        "Leon Weber": 2
+      },
+      "legs": {
+        "Ryan Joyce": 12,
+        "Leon Weber": 8
+      },
+      "setLegs": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship/2027/ryan-joyce-v-leon-weber/",
+      "date": "2026-12-18"
+    },
+    "0-33": {
+      "status": "final",
+      "winner": "Henry Coates",
+      "sets": {
+        "Peter Wright": 1,
+        "Henry Coates": 3
+      },
+      "legs": {
+        "Peter Wright": 5,
+        "Henry Coates": 10
+      },
+      "setLegs": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship/2027/peter-wright-v-henry-coates/",
+      "date": "2026-12-18"
     }
   },
-  "updatedAt": "2026-12-18T00:00:13.137Z",
+  "updatedAt": "2026-12-18T17:04:10.610Z",
   "fantasyTeams": {
     "Jackson": [
       "Luke Littler",
