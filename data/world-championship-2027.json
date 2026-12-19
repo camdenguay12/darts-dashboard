@@ -2114,9 +2114,137 @@
       ],
       "source": "https://dartsuk.co.uk/world-darts-championship/2027/danny-noppert-v-brayden-hall/",
       "date": "2026-12-19"
+    },
+    "0-59": {
+      "status": "final",
+      "winner": "Nitin Kumar",
+      "sets": {
+        "Mike De Decker": 2,
+        "Nitin Kumar": 3
+      },
+      "legs": {
+        "Mike De Decker": 10,
+        "Nitin Kumar": 10
+      },
+      "setLegs": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship/2027/mike-de-decker-v-nitin-kumar/",
+      "date": "2026-12-19"
+    },
+    "0-15": {
+      "status": "final",
+      "winner": "Ricardo Pietreczko",
+      "sets": {
+        "Ricardo Pietreczko": 3,
+        "Daniel Klose": 0
+      },
+      "legs": {
+        "Ricardo Pietreczko": 9,
+        "Daniel Klose": 5
+      },
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship/2027/ricardo-pietreczko-v-daniel-klose/",
+      "date": "2026-12-19"
+    },
+    "0-12": {
+      "status": "final",
+      "winner": "Nathan Aspinall",
+      "sets": {
+        "Nathan Aspinall": 3,
+        "Jimmy van Schie": 1
+      },
+      "legs": {
+        "Nathan Aspinall": 10,
+        "Jimmy van Schie": 7
+      },
+      "setLegs": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship/2027/nathan-aspinall-v-jimmy-van-schie/",
+      "date": "2026-12-19"
+    },
+    "0-54": {
+      "status": "final",
+      "winner": "Luke Woodhouse",
+      "sets": {
+        "Luke Woodhouse": 3,
+        "Ben Robb": 1
+      },
+      "legs": {
+        "Luke Woodhouse": 11,
+        "Ben Robb": 8
+      },
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "source": "https://www.thesun.co.uk/sport/41420307/world-darts-championship-live-results-van-gerwen-gerwyn-price/",
+      "date": "2026-12-19"
     }
   },
-  "updatedAt": "2026-12-19T17:00:18.693Z",
+  "updatedAt": "2026-12-19T23:55:35.358Z",
   "fantasyTeams": {
     "Jackson": [
       "Luke Littler",
