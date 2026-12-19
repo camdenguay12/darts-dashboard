@@ -1846,9 +1846,157 @@
       ],
       "source": "https://dartsuk.co.uk/world-darts-championship/2027/peter-wright-v-henry-coates/",
       "date": "2026-12-18"
+    },
+    "0-28": {
+      "status": "final",
+      "winner": "Martin Schindler",
+      "sets": {
+        "Martin Schindler": 3,
+        "Mario Vandenbogaerde": 1
+      },
+      "legs": {
+        "Martin Schindler": 11,
+        "Mario Vandenbogaerde": 5
+      },
+      "setLegs": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship/2027/martin-schindler-v-mario-vandenbogaerde/",
+      "date": "2026-12-18"
+    },
+    "0-53": {
+      "status": "final",
+      "winner": "Cam Crabtree",
+      "sets": {
+        "Mickey Mansell": 0,
+        "Cam Crabtree": 3
+      },
+      "legs": {
+        "Mickey Mansell": 5,
+        "Cam Crabtree": 9
+      },
+      "setLegs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship/2027/mickey-mansell-v-cam-crabtree/",
+      "date": "2026-12-18"
+    },
+    "0-57": {
+      "status": "final",
+      "winner": "Keane Barry",
+      "sets": {
+        "Keane Barry": 3,
+        "Fallon Sherrock": 1
+      },
+      "legs": {
+        "Keane Barry": 10,
+        "Fallon Sherrock": 5
+      },
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship/2027/keane-barry-v-fallon-sherrock/",
+      "date": "2026-12-18"
+    },
+    "0-56": {
+      "status": "final",
+      "winner": "Michael van Gerwen",
+      "sets": {
+        "Michael van Gerwen": 3,
+        "Jose Marques": 0
+      },
+      "legs": {
+        "Michael van Gerwen": 9,
+        "Jose Marques": 4
+      },
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship/2027/michael-van-gerwen-v-jose-marques/",
+      "date": "2026-12-18"
+    },
+    "0-18": {
+      "status": "final",
+      "winner": "William O’Connor",
+      "sets": {
+        "William O’Connor": 3,
+        "Lihao Wen": 0
+      },
+      "legs": {
+        "William O’Connor": 9,
+        "Lihao Wen": 4
+      },
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "source": "https://dartsuk.co.uk/world-darts-championship/2027/william-oconnor-v-lihao-wen/",
+      "date": "2026-12-18"
     }
   },
-  "updatedAt": "2026-12-18T17:04:10.610Z",
+  "updatedAt": "2026-12-19T00:02:46.205Z",
   "fantasyTeams": {
     "Jackson": [
       "Luke Littler",
