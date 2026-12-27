@@ -2269,7 +2269,8 @@
         ]
       ],
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-20"
+      "date": "2026-12-20",
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-2": {
       "status": "final",
@@ -2301,7 +2302,8 @@
         ]
       ],
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-20"
+      "date": "2026-12-20",
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-5": {
       "status": "final",
@@ -2337,7 +2339,8 @@
         ]
       ],
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-20"
+      "date": "2026-12-20",
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-13": {
       "status": "final",
@@ -2369,7 +2372,8 @@
         ]
       ],
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-20"
+      "date": "2026-12-20",
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-0": {
       "status": "final",
@@ -2397,7 +2401,8 @@
       "legs": {
         "Luke Littler": 9,
         "Adam Sevada": 2
-      }
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-3": {
       "status": "final",
@@ -2429,7 +2434,8 @@
       "legs": {
         "Kevin Doets": 11,
         "Connor Scutt": 7
-      }
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-4": {
       "status": "final",
@@ -2465,7 +2471,8 @@
       "legs": {
         "Beau Greaves": 12,
         "Gabriel Clemens": 6
-      }
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-6": {
       "status": "final",
@@ -2475,7 +2482,30 @@
         "Callan Rydz": 3
       },
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-21"
+      "date": "2026-12-21",
+      "setLegs": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "legs": {
+        "Nathan Aspinall": 7,
+        "Callan Rydz": 10
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-7": {
       "status": "final",
@@ -2485,7 +2515,26 @@
         "Ricardo Pietreczko": 0
       },
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-21"
+      "date": "2026-12-21",
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "legs": {
+        "Rob Cross": 9,
+        "Ricardo Pietreczko": 5
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-8": {
       "status": "final",
@@ -2495,7 +2544,26 @@
         "Bradley Brooks": 0
       },
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-21"
+      "date": "2026-12-21",
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "legs": {
+        "Luke Humphries": 9,
+        "Bradley Brooks": 2
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-9": {
       "status": "final",
@@ -2505,7 +2573,34 @@
         "Ritchie Edhouse": 3
       },
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-21"
+      "date": "2026-12-21",
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "legs": {
+        "William O’Connor": 9,
+        "Ritchie Edhouse": 12
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-10": {
       "status": "final",
@@ -2515,7 +2610,30 @@
         "Charlie Manby": 1
       },
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-21"
+      "date": "2026-12-21",
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "legs": {
+        "Adam Gawlas": 10,
+        "Charlie Manby": 6
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-11": {
       "status": "final",
@@ -2543,7 +2661,8 @@
       "legs": {
         "Jermaine Wattimena": 9,
         "Ricky Evans": 6
-      }
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-12": {
       "status": "final",
@@ -2553,7 +2672,34 @@
         "Archie Self": 3
       },
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-21"
+      "date": "2026-12-21",
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "legs": {
+        "Joe Hunt": 9,
+        "Archie Self": 13
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-14": {
       "status": "final",
@@ -2563,7 +2709,26 @@
         "Karel Sedlacek": 0
       },
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-21"
+      "date": "2026-12-21",
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "legs": {
+        "Martin Schindler": 9,
+        "Karel Sedlacek": 5
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-15": {
       "status": "final",
@@ -2573,7 +2738,30 @@
         "Christian Perez": 1
       },
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-21"
+      "date": "2026-12-21",
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "legs": {
+        "Krzysztof Ratajski": 10,
+        "Christian Perez": 7
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-16": {
       "status": "final",
@@ -2583,7 +2771,26 @@
         "Henry Coates": 0
       },
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-22"
+      "date": "2026-12-22",
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "legs": {
+        "Gian van Veen": 9,
+        "Henry Coates": 6
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-17": {
       "status": "final",
@@ -2593,7 +2800,34 @@
         "Mensur Suljovic": 2
       },
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-22"
+      "date": "2026-12-22",
+      "setLegs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "legs": {
+        "Daryl Gurney": 11,
+        "Mensur Suljovic": 9
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-18": {
       "status": "final",
@@ -2603,7 +2837,30 @@
         "Justin Hood": 3
       },
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-22"
+      "date": "2026-12-22",
+      "setLegs": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "legs": {
+        "Danny Noppert": 9,
+        "Justin Hood": 10
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-19": {
       "status": "final",
@@ -2613,7 +2870,26 @@
         "Michael Smith": 0
       },
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-22"
+      "date": "2026-12-22",
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "legs": {
+        "Gary Anderson": 9,
+        "Michael Smith": 1
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-20": {
       "status": "final",
@@ -2623,7 +2899,30 @@
         "Rob Owen": 1
       },
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-22"
+      "date": "2026-12-22",
+      "setLegs": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "legs": {
+        "Ross Smith": 11,
+        "Rob Owen": 6
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-21": {
       "status": "final",
@@ -2633,7 +2932,34 @@
         "Paolo Nebrida": 2
       },
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-22"
+      "date": "2026-12-22",
+      "setLegs": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "legs": {
+        "Niels Zonneveld": 11,
+        "Paolo Nebrida": 10
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-22": {
       "status": "final",
@@ -2643,7 +2969,26 @@
         "Lukas Wenig": 0
       },
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-22"
+      "date": "2026-12-22",
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "legs": {
+        "Stephen Bunting": 9,
+        "Lukas Wenig": 1
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-23": {
       "status": "final",
@@ -2653,7 +2998,30 @@
         "Raymond van Barneveld": 3
       },
       "source": "https://www.thestatszone.com/2026-27-pdc-world-darts-championship-tournament-page-draw-fixtures-results-statistics-245912",
-      "date": "2026-12-22"
+      "date": "2026-12-22",
+      "setLegs": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "legs": {
+        "Dirk van Duijvenbode": 5,
+        "Raymond van Barneveld": 11
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-24": {
       "status": "final",
@@ -2663,7 +3031,34 @@
         "Alan Soutar": 3
       },
       "source": "https://www.sportingnews.com/au/darts/news/2027-pdc-darts-world-championship-day-13-live-results-scores-schedule/f902139eda9aaee22cc453a9",
-      "date": "2026-12-23"
+      "date": "2026-12-23",
+      "setLegs": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "legs": {
+        "Raymond Smith": 10,
+        "Alan Soutar": 13
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-25": {
       "status": "final",
@@ -2673,7 +3068,30 @@
         "Ryuta Arihara": 1
       },
       "source": "https://www.sportingnews.com/au/darts/news/2027-pdc-darts-world-championship-day-13-live-results-scores-schedule/f902139eda9aaee22cc453a9",
-      "date": "2026-12-23"
+      "date": "2026-12-23",
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "legs": {
+        "Niko Springer": 10,
+        "Ryuta Arihara": 5
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-26": {
       "status": "final",
@@ -2683,7 +3101,30 @@
         "Cam Crabtree": 3
       },
       "source": "https://www.sportingnews.com/au/darts/news/2027-pdc-darts-world-championship-day-13-live-results-scores-schedule/f902139eda9aaee22cc453a9",
-      "date": "2026-12-23"
+      "date": "2026-12-23",
+      "setLegs": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "legs": {
+        "Ryan Searle": 6,
+        "Cam Crabtree": 9
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-27": {
       "status": "final",
@@ -2693,7 +3134,34 @@
         "Man Lok Leung": 3
       },
       "source": "https://www.sportingnews.com/au/darts/news/2027-pdc-darts-world-championship-day-13-live-results-scores-schedule/f902139eda9aaee22cc453a9",
-      "date": "2026-12-23"
+      "date": "2026-12-23",
+      "setLegs": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "legs": {
+        "Luke Woodhouse": 11,
+        "Man Lok Leung": 10
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-28": {
       "status": "final",
@@ -2703,7 +3171,30 @@
         "Keane Barry": 1
       },
       "source": "https://www.sportingnews.com/au/darts/news/2027-pdc-darts-world-championship-day-13-live-results-scores-schedule/f902139eda9aaee22cc453a9",
-      "date": "2026-12-23"
+      "date": "2026-12-23",
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "legs": {
+        "Michael van Gerwen": 9,
+        "Keane Barry": 6
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-29": {
       "status": "final",
@@ -2713,7 +3204,26 @@
         "Nitin Kumar": 0
       },
       "source": "https://www.sportingnews.com/au/darts/news/2027-pdc-darts-world-championship-day-13-live-results-scores-schedule/f902139eda9aaee22cc453a9",
-      "date": "2026-12-23"
+      "date": "2026-12-23",
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "legs": {
+        "Ryan Joyce": 9,
+        "Nitin Kumar": 3
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-30": {
       "status": "final",
@@ -2723,7 +3233,26 @@
         "Max Hopp": 3
       },
       "source": "https://www.sportingnews.com/au/darts/news/2027-pdc-darts-world-championship-day-13-live-results-scores-schedule/f902139eda9aaee22cc453a9",
-      "date": "2026-12-23"
+      "date": "2026-12-23",
+      "setLegs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "legs": {
+        "Wessel Nijman": 3,
+        "Max Hopp": 9
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     },
     "1-31": {
       "status": "final",
@@ -2733,10 +3262,33 @@
         "Dave Chisnall": 3
       },
       "source": "https://www.sportingnews.com/au/darts/news/2027-pdc-darts-world-championship-day-13-live-results-scores-schedule/f902139eda9aaee22cc453a9",
-      "date": "2026-12-23"
+      "date": "2026-12-23",
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "legs": {
+        "Damon Heta": 6,
+        "Dave Chisnall": 9
+      },
+      "legsSource": "https://www.dartn.de/dart-wm/"
     }
   },
-  "updatedAt": "2026-12-24T01:33:00Z",
+  "updatedAt": "2026-12-27T06:11:23.889Z",
   "fantasyTeams": {
     "Jackson": [
       "Luke Littler",
