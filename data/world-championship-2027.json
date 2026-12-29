@@ -3286,9 +3286,637 @@
         "Dave Chisnall": 9
       },
       "legsSource": "https://www.dartn.de/dart-wm/"
+    },
+    "2-0": {
+      "status": "final",
+      "winner": "Luke Littler",
+      "sets": {
+        "Luke Littler": 4,
+        "Scott Williams": 2
+      },
+      "legs": {
+        "Luke Littler": 15,
+        "Scott Williams": 11
+      },
+      "setLegs": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "averages": {
+        "Luke Littler": 102.13,
+        "Scott Williams": 99.2
+      },
+      "date": "2026-12-27",
+      "source": "https://thedartscout.com/world-darts-championship/"
+    },
+    "2-1": {
+      "status": "final",
+      "winner": "Cor Dekker",
+      "sets": {
+        "Cor Dekker": 4,
+        "Kevin Doets": 1
+      },
+      "legs": {
+        "Cor Dekker": 14,
+        "Kevin Doets": 8
+      },
+      "setLegs": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "averages": {
+        "Cor Dekker": 97.34,
+        "Kevin Doets": 96.56
+      },
+      "date": "2026-12-27",
+      "source": "https://thedartscout.com/world-darts-championship/"
+    },
+    "2-2": {
+      "status": "final",
+      "winner": "Beau Greaves",
+      "sets": {
+        "Beau Greaves": 4,
+        "Jack Drayton": 2
+      },
+      "legs": {
+        "Beau Greaves": 13,
+        "Jack Drayton": 10
+      },
+      "setLegs": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "averages": {
+        "Beau Greaves": 98.97,
+        "Jack Drayton": 95.86
+      },
+      "date": "2026-12-27",
+      "source": "https://thedartscout.com/world-darts-championship/"
+    },
+    "2-3": {
+      "status": "final",
+      "winner": "Rob Cross",
+      "sets": {
+        "Callan Rydz": 0,
+        "Rob Cross": 4
+      },
+      "legs": {
+        "Callan Rydz": 3,
+        "Rob Cross": 12
+      },
+      "setLegs": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "averages": {
+        "Callan Rydz": 100.98,
+        "Rob Cross": 102.18
+      },
+      "date": "2026-12-27",
+      "source": "https://thedartscout.com/world-darts-championship/"
+    },
+    "2-4": {
+      "status": "final",
+      "winner": "Luke Humphries",
+      "sets": {
+        "Luke Humphries": 4,
+        "Ritchie Edhouse": 0
+      },
+      "legs": {
+        "Luke Humphries": 12,
+        "Ritchie Edhouse": 5
+      },
+      "setLegs": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "averages": {
+        "Luke Humphries": 102.32,
+        "Ritchie Edhouse": 93.72
+      },
+      "date": "2026-12-28",
+      "source": "https://thedartscout.com/world-darts-championship/"
+    },
+    "2-5": {
+      "status": "final",
+      "winner": "Jermaine Wattimena",
+      "sets": {
+        "Adam Gawlas": 2,
+        "Jermaine Wattimena": 4
+      },
+      "legs": {
+        "Adam Gawlas": 11,
+        "Jermaine Wattimena": 14
+      },
+      "setLegs": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "averages": {
+        "Adam Gawlas": 88.79,
+        "Jermaine Wattimena": 93.58
+      },
+      "date": "2026-12-27",
+      "source": "https://thedartscout.com/world-darts-championship/"
+    },
+    "2-6": {
+      "status": "final",
+      "winner": "Andrew Gilding",
+      "sets": {
+        "Archie Self": 2,
+        "Andrew Gilding": 4
+      },
+      "legs": {
+        "Archie Self": 10,
+        "Andrew Gilding": 14
+      },
+      "setLegs": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "averages": {
+        "Archie Self": 92.19,
+        "Andrew Gilding": 96.64
+      },
+      "date": "2026-12-28",
+      "source": "https://thedartscout.com/world-darts-championship/"
+    },
+    "2-7": {
+      "status": "final",
+      "winner": "Martin Schindler",
+      "sets": {
+        "Martin Schindler": 4,
+        "Krzysztof Ratajski": 2
+      },
+      "legs": {
+        "Martin Schindler": 15,
+        "Krzysztof Ratajski": 12
+      },
+      "setLegs": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "averages": {
+        "Martin Schindler": 98.98,
+        "Krzysztof Ratajski": 101.96
+      },
+      "date": "2026-12-27",
+      "source": "https://thedartscout.com/world-darts-championship/"
+    },
+    "2-8": {
+      "status": "final",
+      "winner": "Daryl Gurney",
+      "sets": {
+        "Gian van Veen": 3,
+        "Daryl Gurney": 4
+      },
+      "legs": {
+        "Gian van Veen": 11,
+        "Daryl Gurney": 14
+      },
+      "setLegs": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "averages": {
+        "Gian van Veen": 94.83,
+        "Daryl Gurney": 96.36
+      },
+      "date": "2026-12-28",
+      "source": "https://thedartscout.com/world-darts-championship/"
+    },
+    "2-9": {
+      "status": "final",
+      "winner": "Gary Anderson",
+      "sets": {
+        "Justin Hood": 1,
+        "Gary Anderson": 4
+      },
+      "legs": {
+        "Justin Hood": 3,
+        "Gary Anderson": 13
+      },
+      "setLegs": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "averages": {
+        "Justin Hood": 93.44,
+        "Gary Anderson": 103.23
+      },
+      "date": "2026-12-28",
+      "source": "https://thedartscout.com/world-darts-championship/"
+    },
+    "2-10": {
+      "status": "final",
+      "winner": "Ross Smith",
+      "sets": {
+        "Ross Smith": 4,
+        "Niels Zonneveld": 1
+      },
+      "legs": {
+        "Ross Smith": 12,
+        "Niels Zonneveld": 8
+      },
+      "setLegs": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "averages": {
+        "Ross Smith": 102.92,
+        "Niels Zonneveld": 99.94
+      },
+      "date": "2026-12-28",
+      "source": "https://thedartscout.com/world-darts-championship/"
+    },
+    "2-11": {
+      "status": "final",
+      "winner": "Stephen Bunting",
+      "sets": {
+        "Stephen Bunting": 4,
+        "Raymond van Barneveld": 1
+      },
+      "legs": {
+        "Stephen Bunting": 14,
+        "Raymond van Barneveld": 6
+      },
+      "setLegs": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "averages": {
+        "Stephen Bunting": 98.32,
+        "Raymond van Barneveld": 92.79
+      },
+      "date": "2026-12-29",
+      "source": "https://thedartscout.com/world-darts-championship/"
+    },
+    "2-12": {
+      "status": "final",
+      "winner": "Alan Soutar",
+      "sets": {
+        "Alan Soutar": 4,
+        "Niko Springer": 1
+      },
+      "legs": {
+        "Alan Soutar": 14,
+        "Niko Springer": 5
+      },
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "averages": {
+        "Alan Soutar": 99.41,
+        "Niko Springer": 87.54
+      },
+      "date": "2026-12-28",
+      "source": "https://thedartscout.com/world-darts-championship/"
+    },
+    "2-13": {
+      "status": "final",
+      "winner": "Cam Crabtree",
+      "sets": {
+        "Cam Crabtree": 4,
+        "Man Lok Leung": 2
+      },
+      "legs": {
+        "Cam Crabtree": 16,
+        "Man Lok Leung": 9
+      },
+      "setLegs": [
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "averages": {
+        "Cam Crabtree": 93.58,
+        "Man Lok Leung": 88.53
+      },
+      "date": "2026-12-29",
+      "source": "https://thedartscout.com/world-darts-championship/"
+    },
+    "2-15": {
+      "status": "final",
+      "winner": "Dave Chisnall",
+      "sets": {
+        "Max Hopp": 2,
+        "Dave Chisnall": 4
+      },
+      "legs": {
+        "Max Hopp": 12,
+        "Dave Chisnall": 13
+      },
+      "setLegs": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "averages": {
+        "Max Hopp": 88.19,
+        "Dave Chisnall": 93.52
+      },
+      "date": "2026-12-29",
+      "source": "https://thedartscout.com/world-darts-championship/"
     }
   },
-  "updatedAt": "2026-12-27T06:11:23.889Z",
+  "updatedAt": "2026-12-29T20:29:16.505Z",
   "fantasyTeams": {
     "Jackson": [
       "Luke Littler",
